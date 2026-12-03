@@ -1,4 +1,3 @@
-/* Основные стили проекта. Это стили для темы, которую вы верстаете первой. */
 .page {
   color: var(--text);
   font-family: "IBM Plex Mono", monospace;
@@ -118,4 +117,44 @@
   font-size: inherit;
   font-weight: bold;
   background-color: var(--accent);
+}
+
+.content {
+  display: grid;
+  gap: 50px;
+  padding: 40px var(--edge);
+}
+
+.section,
+.cards {
+  display: grid;
+  align-content: start;
+  align-items: start;
+  gap: 20px;
+}
+
+.section-title {
+  color: var(--decoration);
+  font-size: inherit;
+}
+
+.card p {
+  margin-top: 10px;
+}
+
+.tip-title {
+  font-weight: normal;
+}
+
+.text-link {
+  text-decoration: none;
+  text-shadow: 2px 2px var(--accent);
+}
+
+.text-link:hover {
+  border-bottom: 1px solid currentColor;
+}
+
+.text-link:focus-visible {
+  outline: 1px solid currentColor;
 }
